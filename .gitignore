@@ -1,6 +1,9 @@
 *#
 *~
 auto-save-list
+history
+tramp
+recentf.eld
 
 elpa/
 eln-cache/
